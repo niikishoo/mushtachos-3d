@@ -1,0 +1,173 @@
+:root {
+  --lime: #a3e635;
+  --bg: #0d0d0d;
+  --text: #e5e5e5;
+  --muted: #8a8a8a;
+}
+
+.app {
+  position: relative;
+  width: 100vw;
+}
+
+.canvas-fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #000;
+  z-index: 0;
+}
+
+.scroll-wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+.section {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2.5rem;
+}
+
+.eyebrow {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--lime);
+  margin-bottom: 1.2rem;
+}
+
+.hero-title {
+  font-family: 'Rubik Wet Paint', cursive;
+  font-size: clamp(48px, 10vw, 120px);
+  line-height: 0.95;
+  color: var(--text);
+  margin: 0;
+}
+
+.hero-title .lime {
+  display: block;
+  color: var(--lime);
+}
+
+.section-title {
+  font-family: 'Rubik Wet Paint', cursive;
+  font-size: clamp(32px, 5vw, 56px);
+  color: var(--text);
+  margin: 0 0 3rem;
+}
+
+.btn-prime {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 2.5rem;
+  background: var(--lime);
+  color: #0d0d0d;
+  font-family: 'Creepster', cursive;
+  font-size: 22px;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn-prime:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 36px rgba(163, 230, 53, 0.28);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+  max-width: 720px;
+  width: 100%;
+}
+
+.card {
+  background: rgba(17, 17, 17, 0.55);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(163, 230, 53, 0.15);
+  border-radius: 10px;
+  padding: 1.8rem 1.4rem;
+  text-align: left;
+}
+
+.card-name {
+  font-family: 'Creepster', cursive;
+  font-size: 26px;
+  color: var(--lime);
+  margin: 0 0 6px;
+}
+
+.card-tag {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12.5px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  margin: 0;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 960px;
+  width: 100%;
+}
+
+.step {
+  background: rgba(17, 17, 17, 0.55);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(163, 230, 53, 0.15);
+  border-radius: 10px;
+  padding: 2rem 1.5rem;
+  text-align: left;
+}
+
+.step-n {
+  font-family: 'Rubik Wet Paint', cursive;
+  font-size: 40px;
+  color: var(--lime);
+  opacity: 0.5;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.step h3 {
+  font-family: 'Creepster', cursive;
+  font-size: 22px;
+  color: var(--text);
+  margin: 0 0 0.5rem;
+}
+
+.step p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: #052e16;
+}
+
+@media (max-width: 720px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+}

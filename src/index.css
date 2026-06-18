@@ -1,0 +1,25 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background: #0d0d0d;
+  color: #e5e5e5;
+  font-family: 'DM Sans', sans-serif;
+}
+
+#root {
+  width: 100vw;
+}
